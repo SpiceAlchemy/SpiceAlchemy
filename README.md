@@ -18,7 +18,7 @@ digital products through AI-assisted development and automation.
 | Project | Overview |
 | :--- | :--- |
 | **Vado** | Intelligent travel planning, social discovery, and commerce. |
-| **Novara** | AI-powered career intelligence and opportunity management. |
+| **Tailored** | AI-powered career intelligence and opportunity management. |
 | **Studio** | AI-powered marketing and creative production. |
 | **Arc AI** | Narrative intelligence and knowledge transformation. |
 | **Zuri AI** | Intelligent content strategy and creation. |
